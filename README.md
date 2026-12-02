@@ -4,7 +4,7 @@ There are millions of trades made in the global financial market every day. Data
 With the power of the latest artificial intelligence research, people analyze & trade automatically and intelligently. This list contains the research, tools and code that people use to beat the market.
 
 [[中文资源](./chinese.md)]
-
+ 
 ## Contents
 
 - [Agents](#agents)
